@@ -45,7 +45,7 @@ export default function LandingPage() {
       <HeroCarouselLogo
       logoText="مطعم البلاطان"
       description="تجربة طعام لا تُنسى حيث يمتزج المذاق الأصيل بالفخامة والخدمة الراقية في قلب المدينة."
-      buttons={[{ text: "احجز طاولتك", href: "#contact" }]}
+      buttons={[{ text: "احجز طاولتك الآن", href: "#contact" }]}
       slides={[
         { imageSrc: "http://img.b2bpic.net/free-photo/close-up-restaurant-table-with-pink-velvet-chairs-grey-painted-hall-with-classic-paintings_140725-8705.jpg?_wi=1", imageAlt: "فاخر" },
         { imageSrc: "http://img.b2bpic.net/free-photo/baker-hands-pouring-oil-dough-composition_23-2148302923.jpg?_wi=1", imageAlt: "مذاق" },
