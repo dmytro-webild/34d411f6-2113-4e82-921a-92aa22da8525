@@ -65,23 +65,23 @@ export default function LandingPage() {
       ]}
       slides={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-restaurant-table-with-pink-velvet-chairs-grey-painted-hall-with-classic-paintings_140725-8705.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-restaurant-table-with-pink-velvet-chairs-grey-painted-hall-with-classic-paintings_140725-8705.jpg?_wi=1",
           imageAlt: "فاخر",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/baker-hands-pouring-oil-dough-composition_23-2148302923.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/baker-hands-pouring-oil-dough-composition_23-2148302923.jpg?_wi=1",
           imageAlt: "مذاق",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/cocktail-wooden-table-restaurant_23-2147936121.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/cocktail-wooden-table-restaurant_23-2147936121.jpg?_wi=1",
           imageAlt: "تصميم",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/lunch-set-chocan-salat-borschc-meat-with-mashed-potato-top-view_140725-11299.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/lunch-set-chocan-salat-borschc-meat-with-mashed-potato-top-view_140725-11299.jpg?_wi=1",
           imageAlt: "طعام",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bar-table-with-bar-chairs-cafe_181624-60461.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bar-table-with-bar-chairs-cafe_181624-60461.jpg?_wi=1",
           imageAlt: "أجواء",
         },
         {
@@ -231,7 +231,7 @@ export default function LandingPage() {
           quote: "أفضل تجربة طعام في المدينة بدون منازع.",
           tag: "ممتاز",
           avatarSrc: "http://img.b2bpic.net/free-photo/close-up-image-happy-smiling-woman-enjoy-her-morning-french-breakfast-open-cafe-terrace-tasty-organic-food-holding-french-croissant-her-hand_291049-526.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-restaurant-table-with-pink-velvet-chairs-grey-painted-hall-with-classic-paintings_140725-8705.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-restaurant-table-with-pink-velvet-chairs-grey-painted-hall-with-classic-paintings_140725-8705.jpg?_wi=2",
           imageAlt: "happy customer fine dining",
         },
         {
@@ -242,7 +242,7 @@ export default function LandingPage() {
           quote: "خدمة رائعة وطعام لا يُقاوم.",
           tag: "رائع",
           avatarSrc: "http://img.b2bpic.net/free-photo/charming-brunette-black-dress-is-standing-by-her-man-who-sits-table-luxury-restaurant_613910-18639.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/baker-hands-pouring-oil-dough-composition_23-2148302923.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/baker-hands-pouring-oil-dough-composition_23-2148302923.jpg?_wi=2",
           imageAlt: "happy customer fine dining",
         },
         {
@@ -253,7 +253,7 @@ export default function LandingPage() {
           quote: "الأجواء مثالية للعائلات والمناسبات.",
           tag: "مميز",
           avatarSrc: "http://img.b2bpic.net/free-photo/medium-shot-couple-having-lunch-luxury-restaurant_23-2150598413.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/cocktail-wooden-table-restaurant_23-2147936121.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/cocktail-wooden-table-restaurant_23-2147936121.jpg?_wi=2",
           imageAlt: "happy customer fine dining",
         },
         {
@@ -264,7 +264,7 @@ export default function LandingPage() {
           quote: "تنوع الأطباق مذهل، أنصح به الجميع.",
           tag: "مذهل",
           avatarSrc: "http://img.b2bpic.net/free-photo/multicultural-friends-laughing-together-medium-shot_23-2148422484.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/lunch-set-chocan-salat-borschc-meat-with-mashed-potato-top-view_140725-11299.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/lunch-set-chocan-salat-borschc-meat-with-mashed-potato-top-view_140725-11299.jpg?_wi=2",
           imageAlt: "happy customer fine dining",
         },
         {
@@ -275,7 +275,7 @@ export default function LandingPage() {
           quote: "تجربة استثنائية من كل الجوانب.",
           tag: "استثنائي",
           avatarSrc: "http://img.b2bpic.net/free-photo/having-lunch-spacious-restaurant_52683-117480.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bar-table-with-bar-chairs-cafe_181624-60461.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bar-table-with-bar-chairs-cafe_181624-60461.jpg?_wi=2",
           imageAlt: "happy customer fine dining",
         },
       ]}
